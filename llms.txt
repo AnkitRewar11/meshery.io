@@ -98,6 +98,16 @@ Designs capture the desired state of your infrastructure, components and relatio
 
  DEPLOYMENT
 
+#### Agentic Cloud Cost Monitoring System
+
+###### MESHERY428b
+
+ ](https://meshery.io/catalog/deployment/agentic-cloud-cost-monitoring-system-00f28ecf-33cc-428b-be2a-4f9f9ee55d64.html)
+
+[ 
+
+ DEPLOYMENT
+
 #### vault-0.30.1.tgz
 
 ###### MESHERY40c7
@@ -113,6 +123,16 @@ Designs capture the desired state of your infrastructure, components and relatio
 ###### MESHERY4649
 
  ](https://meshery.io/catalog/deployment/example-labels-and-annotations-02413809-9fbf-4649-ae22-3d0947d264c6.html)
+
+[ 
+
+ DEPLOYMENT
+
+#### SmartNote Design
+
+###### MESHERY4196
+
+ ](https://meshery.io/catalog/deployment/smartnote-design-03397972-6da4-4196-a52f-161203c79ef8.html)
 
 [ 
 
@@ -148,6 +168,16 @@ Designs capture the desired state of your infrastructure, components and relatio
 
  DEPLOYMENT
 
+#### Abhiram-webapp
+
+###### MESHERY4941
+
+ ](https://meshery.io/catalog/deployment/abhiram-webapp-082aa60b-b46a-4941-80cc-eca8c9f97f6b.html)
+
+[ 
+
+ DEPLOYMENT
+
 #### Fault-tolerant batch workloads on GKE
 
 ###### MESHERY4b55
@@ -173,6 +203,16 @@ Designs capture the desired state of your infrastructure, components and relatio
 ###### MESHERY4bf8
 
  ](https://meshery.io/catalog/deployment/run-daemonset-on-gke-autopilot-0aa86dd0-415c-4bf8-ae76-832560470b74.html)
+
+[ 
+
+ DEPLOYMENT
+
+#### SeekHostel-copy
+
+###### MESHERY4160
+
+ ](https://meshery.io/catalog/deployment/seekhostel-copy-0af60a5c-f58a-4160-b48d-4ad49dda732d.html)
 
 [ 
 
@@ -333,6 +373,16 @@ Designs capture the desired state of your infrastructure, components and relatio
 ###### MESHERY4170
 
  ](https://meshery.io/catalog/deployment/gitlab-runner-deployment-129c524b-ead9-4170-b236-a1c9dd274ece.html)
+
+[ 
+
+ DEPLOYMENT
+
+#### Cloud-Native Web Service Stack
+
+###### MESHERY48a9
+
+ ](https://meshery.io/catalog/deployment/cloud-native-web-service-stack-133a7ef9-0fa9-48a9-818f-589510933915.html)
 
 [ 
 
@@ -718,6 +768,26 @@ Designs capture the desired state of your infrastructure, components and relatio
 
  DEPLOYMENT
 
+#### Meshery Playground - Web App (Copy)
+
+###### MESHERY4be6
+
+ ](https://meshery.io/catalog/deployment/meshery-playground-web-app-copy-2e9f4e28-b9c2-4be6-9cb1-a93615470675.html)
+
+[ 
+
+ DEPLOYMENT
+
+#### my-first-design
+
+###### MESHERY4148
+
+ ](https://meshery.io/catalog/deployment/my-first-design-2f73884e-e86b-4148-b6e5-73f308f31713.html)
+
+[ 
+
+ DEPLOYMENT
+
 #### VPC-WORKFLOW-DESIGN
 
 ###### MESHERY461e
@@ -763,6 +833,16 @@ Designs capture the desired state of your infrastructure, components and relatio
 ###### MESHERY4f4c
 
  ](https://meshery.io/catalog/deployment/weather-forecasting-app-3039deb0-7a26-4f4c-ab4c-a4c45a4f281c.html)
+
+[ 
+
+ DEPLOYMENT
+
+#### Gemma 7B SageMaker Inference Endpoint
+
+###### MESHERY49c1
+
+ ](https://meshery.io/catalog/deployment/gemma-7b-sagemaker-inference-endpoint-303a263a-13ec-49c1-a4a7-a617cc76bc6b.html)
 
 [ 
 
@@ -988,6 +1068,16 @@ Designs capture the desired state of your infrastructure, components and relatio
 
  DEPLOYMENT
 
+#### Azure AI & ML Microservices Pipeline
+
+###### MESHERY4371
+
+ ](https://meshery.io/catalog/deployment/azure-ai-ml-microservices-pipeline-3d6d2657-79b2-4371-9678-721b8a367afa.html)
+
+[ 
+
+ DEPLOYMENT
+
 #### kibana-helm-design-fixed
 
 ###### MESHERY4c10
@@ -1138,6 +1228,16 @@ Designs capture the desired state of your infrastructure, components and relatio
 
  DEPLOYMENT
 
+#### kubernetes-orchestration-management
+
+###### MESHERY4139
+
+ ](https://meshery.io/catalog/deployment/kubernetes-orchestration-management-463898cd-548f-4139-a89a-1662023ea54b.html)
+
+[ 
+
+ DEPLOYMENT
+
 #### MongoDB with the Mongo Express admin UI
 
 ###### MESHERY4d97
@@ -1198,11 +1298,11 @@ Designs capture the desired state of your infrastructure, components and relatio
 
  DEPLOYMENT
 
-#### VoteSecure-Architecture
+#### VoteSecure-K8s-Architecture
 
 ###### MESHERY4936
 
- ](https://meshery.io/catalog/deployment/votesecure-architecture-4c7673f9-d20c-4936-8890-e1fb5dcfc43f.html)
+ ](https://meshery.io/catalog/deployment/votesecure-k8s-architecture-4c7673f9-d20c-4936-8890-e1fb5dcfc43f.html)
 
 [ 
 
@@ -1418,6 +1518,16 @@ Designs capture the desired state of your infrastructure, components and relatio
 
  DEPLOYMENT
 
+#### Agentic Rag Architecture
+
+###### MESHERY4660
+
+ ](https://meshery.io/catalog/deployment/agentic-rag-architecture-5cf1b2a1-ec5b-4660-b620-ef288c5b1aea.html)
+
+[ 
+
+ DEPLOYMENT
+
 #### Hierarchical Parent Wallet Relationship
 
 ###### MESHERY49a4
@@ -1563,6 +1673,16 @@ Designs capture the desired state of your infrastructure, components and relatio
 ###### MESHERY404f
 
  ](https://meshery.io/catalog/deployment/design-annotation-patterns-69fdde5f-c7fb-404f-b785-154586b354ae.html)
+
+[ 
+
+ DEPLOYMENT
+
+#### NGINX behind a Kubernetes ClusterIP Service
+
+###### MESHERY4bf8
+
+ ](https://meshery.io/catalog/deployment/nginx-behind-a-kubernetes-clusterip-service-6a32b9ad-60e2-4bf8-bb1d-474f5107697f.html)
 
 [ 
 
@@ -2008,6 +2128,16 @@ Designs capture the desired state of your infrastructure, components and relatio
 
  DEPLOYMENT
 
+#### aws efs
+
+###### MESHERY4b12
+
+ ](https://meshery.io/catalog/deployment/aws-efs-8e09b604-e558-4b12-9b0b-f0c92f55e935.html)
+
+[ 
+
+ DEPLOYMENT
+
 #### aws-infra
 
 ###### MESHERY4b50
@@ -2033,6 +2163,16 @@ Designs capture the desired state of your infrastructure, components and relatio
 ###### MESHERY4ce5
 
  ](https://meshery.io/catalog/deployment/edge-permission-relationship-90ae7d59-1eba-4ce5-b029-d14f79f1895f.html)
+
+[ 
+
+ DEPLOYMENT
+
+#### AETHER
+
+###### MESHERY4274
+
+ ](https://meshery.io/catalog/deployment/aether-933ead3b-8991-4274-bf96-4f12191f03d3.html)
 
 [ 
 
@@ -2128,6 +2268,16 @@ Designs capture the desired state of your infrastructure, components and relatio
 
  DEPLOYMENT
 
+#### STRATOS v2 : Geo-Distributed AI Workload Platform
+
+###### MESHERY437e
+
+ ](https://meshery.io/catalog/deployment/stratos-v2-geo-distributed-ai-workload-platform-9df3db05-520e-437e-8944-1027a4f819a6.html)
+
+[ 
+
+ DEPLOYMENT
+
 #### pv-pvc-edge-non-binding-reference-relationship
 
 ###### MESHERY4ea1
@@ -2188,6 +2338,16 @@ Designs capture the desired state of your infrastructure, components and relatio
 
  DEPLOYMENT
 
+#### STRATOS : Geo-Distributed AI Workload Platform
+
+###### MESHERY4ab2
+
+ ](https://meshery.io/catalog/deployment/stratos-geo-distributed-ai-workload-platform-a21a4879-4f80-4ab2-a101-6e340af0cc80.html)
+
+[ 
+
+ DEPLOYMENT
+
 #### Keycloak SSO with OAuth2 Proxy design
 
 ###### MESHERY4385
@@ -2203,6 +2363,26 @@ Designs capture the desired state of your infrastructure, components and relatio
 ###### MESHERY4c80
 
  ](https://meshery.io/catalog/deployment/wordpress-26-0-0-tgz-a3a75d20-9453-4c80-a404-4d126fc72aa9.html)
+
+[ 
+
+ DEPLOYMENT
+
+#### AWS Architecture Starter Template
+
+###### MESHERY4b12
+
+ ](https://meshery.io/catalog/deployment/aws-architecture-starter-template-a3be228c-f7fe-4b12-9aa7-9fa00e14bc1a.html)
+
+[ 
+
+ DEPLOYMENT
+
+#### Full-Stack Kubernetes Architecture with Azure PostgreSQL, Redis & Grafana
+
+###### MESHERY4f2a
+
+ ](https://meshery.io/catalog/deployment/full-stack-kubernetes-architecture-with-azure-postgresql-redis-grafana-a571ebae-6b41-4f2a-98c3-82b1fd349980.html)
 
 [ 
 
@@ -2328,6 +2508,16 @@ Designs capture the desired state of your infrastructure, components and relatio
 
  DEPLOYMENT
 
+#### Cloud-Native Web Application
+
+###### MESHERY49aa
+
+ ](https://meshery.io/catalog/deployment/cloud-native-web-application-acc1975a-f2af-49aa-b090-d246d3d72522.html)
+
+[ 
+
+ DEPLOYMENT
+
 #### Untitled Design
 
 ###### MESHERY4e3f
@@ -2343,6 +2533,16 @@ Designs capture the desired state of your infrastructure, components and relatio
 ###### MESHERY4e21
 
  ](https://meshery.io/catalog/deployment/registry-grounded-ai-application-infrastructure-b046745b-215d-4e21-80c8-00ada44f73f8.html)
+
+[ 
+
+ DEPLOYMENT
+
+#### HA NGINX Gateway Architecture
+
+###### MESHERY4ed1
+
+ ](https://meshery.io/catalog/deployment/ha-nginx-gateway-architecture-b21d177a-9807-4ed1-9d6e-4b20166d2685.html)
 
 [ 
 
@@ -2718,6 +2918,16 @@ Designs capture the desired state of your infrastructure, components and relatio
 
  DEPLOYMENT
 
+#### ml-api-nginx-deployment
+
+###### MESHERY4f67
+
+ ](https://meshery.io/catalog/deployment/ml-api-nginx-deployment-d9eb8548-8578-4f67-b76e-32a97ab77b0f.html)
+
+[ 
+
+ DEPLOYMENT
+
 #### Azure Microservices Architecture with AKS design
 
 ###### MESHERY4395
@@ -2748,11 +2958,31 @@ Designs capture the desired state of your infrastructure, components and relatio
 
  DEPLOYMENT
 
+#### Stateless NGINX Web App with ConfigMap and Ingress
+
+###### MESHERY4f63
+
+ ](https://meshery.io/catalog/deployment/stateless-nginx-web-app-with-configmap-and-ingress-dd585eb5-5576-4f63-9012-2a4daa4317c3.html)
+
+[ 
+
+ DEPLOYMENT
+
 #### Kubernetes Web App Architecture
 
 ###### MESHERY4fec
 
  ](https://meshery.io/catalog/deployment/kubernetes-web-app-architecture-dd7175a6-28fe-4fec-aab1-46d7768af812.html)
+
+[ 
+
+ DEPLOYMENT
+
+#### adaptive-load-balancer-demo
+
+###### MESHERY473a
+
+ ](https://meshery.io/catalog/deployment/adaptive-load-balancer-demo-dee5d935-b8ae-473a-ab45-99c8650b31ce.html)
 
 [ 
 
@@ -2833,6 +3063,16 @@ Designs capture the desired state of your infrastructure, components and relatio
 ###### MESHERY4502
 
  ](https://meshery.io/catalog/deployment/kubernetes-sample-application-e69a9629-1b73-4502-993c-8bf8e20368ce.html)
+
+[ 
+
+ DEPLOYMENT
+
+#### FirstDesign
+
+###### MESHERY4213
+
+ ](https://meshery.io/catalog/deployment/firstdesign-e710b241-6a91-4213-81ad-cbeca22f611c.html)
 
 [ 
 
@@ -2968,6 +3208,16 @@ Designs capture the desired state of your infrastructure, components and relatio
 
  DEPLOYMENT
 
+#### go-api-starter
+
+###### MESHERY4b18
+
+ ](https://meshery.io/catalog/deployment/go-api-starter-ebeb4690-e9d4-4b18-9c03-4c7cd49d6b88.html)
+
+[ 
+
+ DEPLOYMENT
+
 #### Network(Service -\> Endpoint)
 
 ###### MESHERY440f
@@ -2993,6 +3243,26 @@ Designs capture the desired state of your infrastructure, components and relatio
 ###### MESHERY446c
 
  ](https://meshery.io/catalog/deployment/kubernetes-cluster-architecture-design-ee6fcb5e-852c-446c-91f4-9715116a7844.html)
+
+[ 
+
+ DEPLOYMENT
+
+#### Atharva - WordPress Kubernetes Architecture
+
+###### MESHERY4fce
+
+ ](https://meshery.io/catalog/deployment/atharva-wordpress-kubernetes-architecture-efb9258a-773e-4fce-8f62-a444299eaf1f.html)
+
+[ 
+
+ DEPLOYMENT
+
+#### Canary Release with Policy Guardrails
+
+###### MESHERY45e9
+
+ ](https://meshery.io/catalog/deployment/canary-release-with-policy-guardrails-f04fa69e-5574-45e9-81db-e1d84922f717.html)
 
 [ 
 
@@ -3143,6 +3413,16 @@ Designs capture the desired state of your infrastructure, components and relatio
 ###### MESHERY40e7
 
  ](https://meshery.io/catalog/deployment/serving-t5-large-language-model-with-torchserve-fb8a31f7-0adb-40e7-ac26-bffb0a0f4547.html)
+
+[ 
+
+ DEPLOYMENT
+
+#### Secure GitOps-Driven Kubernetes Design with Observability
+
+###### MESHERY4b6d
+
+ ](https://meshery.io/catalog/deployment/secure-gitops-driven-kubernetes-design-with-observability-fc303884-563b-4b6d-b090-cfee2974ce91.html)
 
 [ 
 
@@ -3818,6 +4098,16 @@ Designs capture the desired state of your infrastructure, components and relatio
 
  SECURITY
 
+#### Meshery Ingress TLS with cert-manager
+
+###### MESHERY4a4b
+
+ ](https://meshery.io/catalog/security/meshery-ingress-tls-with-cert-manager-b304db7a-0d0d-4a4b-8e1d-cf6d578229d7.html)
+
+[ 
+
+ SECURITY
+
 #### GlusterFS Service
 
 ###### MESHERY4aa9
@@ -4218,6 +4508,16 @@ Designs capture the desired state of your infrastructure, components and relatio
 
  WORKLOADS
 
+#### Cloud-Native Microservices Platform
+
+###### MESHERY4f4f
+
+ ](https://meshery.io/catalog/workloads/cloud-native-microservices-platform-aed35098-a5e1-4f4f-bc32-2a9dc104ba01.html)
+
+[ 
+
+ WORKLOADS
+
 #### Persistent Volume
 
 ###### MESHERY4f33
@@ -4238,6 +4538,26 @@ Designs capture the desired state of your infrastructure, components and relatio
 
  WORKLOADS
 
+#### WordPress on Kubernetes with MySQL
+
+###### MESHERY4532
+
+ ](https://meshery.io/catalog/workloads/wordpress-on-kubernetes-with-mysql-bc1cc8eb-1171-4532-a62f-cb9d247b4c22.html)
+
+[ 
+
+ WORKLOADS
+
+#### TierGate API Gateway Architecture
+
+###### MESHERY48f7
+
+ ](https://meshery.io/catalog/workloads/tiergate-api-gateway-architecture-c266e87c-48c4-48f7-9b01-b26de6c5c6ed.html)
+
+[ 
+
+ WORKLOADS
+
 #### Kubernetes Cluster Architecture
 
 ###### MESHERY492c
@@ -4253,6 +4573,16 @@ Designs capture the desired state of your infrastructure, components and relatio
 ###### MESHERY4ec6
 
  ](https://meshery.io/catalog/workloads/my-first-kubernetes-design-c42eb6d0-74ce-4ec6-b50f-97728b2f14bb.html)
+
+[ 
+
+ WORKLOADS
+
+#### AI-ML-Inference-Architecture
+
+###### MESHERY4441
+
+ ](https://meshery.io/catalog/workloads/ai-ml-inference-architecture-cdf6d862-3b26-4441-8319-ec5f70af2c5b.html)
 
 [ 
 
@@ -4304,7 +4634,7 @@ Designs capture the desired state of your infrastructure, components and relatio
 
  ](https://meshery.io/catalog/workloads/zookeeper-cluster-fde9c2da-e402-4f53-b7cd-02036ac65043.html)
 
-421
+454
 
 Designs
 
@@ -4318,7 +4648,7 @@ Create as many workspaces as you need to organize designs, environments, and acc
 
 [Learn about Workspaces](https://docs.meshery.io/concepts/logical/workspaces)
 
-  
+[](https://meshery.io/assets/images/features/workspace.gif)  
 
 ## Manage your resources with Environments
 
@@ -4326,13 +4656,15 @@ Environments make it easier for you to manage, share, and work with a collection
 
 [View Docs](https://docs.meshery.io/concepts/logical/environments)
 
+[](https://meshery.io/assets/images/features/environments.gif)
+
 ## The foundation for your internal developer platform.
 
 Meshery includes both REST APIs and GraphQL APIs, pluggable adapters via gRPCs, hot-loadable ReactJS and hot-loadable Golang binaries. The great number of [extension points](https://docs.meshery.io/extensibility) in Meshery make it ideal as the foundation of your internal developer platform. Package your own models so your organization's rules about how infrastructure fits together are enforced for every engineer and every agent.
 
-[Create your own model](https://docs.meshery.io/project/contributing/contributing-models#instructions-for-creating-a-new-model)
+[Create your own model](https://docs.meshery.io/project/contributing/models/models/#importing-and-creating-models)
 
- 
+[](https://meshery.io/assets/images/features/meshery-platform-engineering.webp)
 
 ## Operate across clusters and clouds
 
@@ -4340,7 +4672,7 @@ See live state through MeshSync discovery and act on many clusters and cloud acc
 
 [View Docs](https://docs.meshery.io/guides/configuration-management)
 
-  
+[](https://meshery.io/assets/images/screens/multi-cluster-management.gif)  
 
 Where Meshery fits
 
@@ -4411,7 +4743,7 @@ The fastest way to put your hands on Meshery is in its playground. No installati
 
 Choose a platform and see how easy it is to start managing cloud native infrastructure with a single command.
 
- Bash User Brew User Docker User Kubernetes User Windows User Google Kubernetes AWS Elastic Kubernetes AKS Minikube Helm 
+Bash UserBrew UserDocker UserKubernetes UserWindows UserGoogle KubernetesAWS Elastic KubernetesAKSMinikubeHelm
 
 ### Bash using Mac or Linux
 
